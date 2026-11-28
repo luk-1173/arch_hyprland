@@ -1,0 +1,77 @@
+* {
+	/* Global waybar settings */
+		font-family: "JetBrainsMono Nerd Font";
+		font-size: 16px;
+		font-weight: bold;
+		min-width: 0;
+    border-radius: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: #cdd6f4;
+		border-radius: 15px;
+}
+
+tooltip {
+		background: #1e1e2e;
+		border: 1px solid #45475a;
+		border-radius: 15px;
+}
+
+tooltip label {
+		color: #cdd6f4;
+		padding: 6px;
+}
+
+/* Workspaces */ 
+#workspaces button {
+		color: #6c7086;
+		padding: 0 8px;
+		border-radius: 10px;
+}
+
+#workspaces button.active {
+	  color: #cba6f7;
+    background: transparent;
+}
+
+/* Center module styling */
+.modules-center {
+	  background: #1e1e2e;
+    padding: 0 12px;
+    margin: 4px 2px;
+    border-radius: 10px;
+}
+
+/* Group modules styling */
+#clock,
+#workspaces,
+#network,
+#pulseaudio,
+#battery {
+	  background: #1e1e2e;
+    padding: 0 12px;
+    margin: 4px 2px;
+    border-radius: 10px;
+}
+
+/* Netwok */
+#network,
+#network.disconnected {
+	margin-left: 10px;
+}
+
+/* Battery */
+#battery.charging,
+#battery.plugged,
+#battery.critical.charging,
+#battery.critical.plugged {
+		background-color: transparent;
+		color: #00ff00;
+}
+
+#battery.critical:not(.charging) {
+    background-color: transparent;
+		color: #ff0000;
+}

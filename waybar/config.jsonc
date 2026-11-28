@@ -1,0 +1,59 @@
+{
+	// Basic configuration
+	"layer": "top",
+	"spacing": 8,
+	"margin-top": 10,
+	"modules-center": ["clock", "hyprland/workspaces", "network", "pulseaudio", "battery"],
+
+	// Modules configuration
+	"clock": {
+		"interval": 60,
+		"format": "{:%H:%M}",
+		"tooltip-format": "{:%a, %d %b}",
+		"max-length": 25
+	},
+
+	"hyprland/workspaces": {
+		"format": "{icon}",
+		"on-click": "activate",
+		"format-icons": {
+		"active": "󰝥",
+		"default": ""
+		}
+	},
+
+	"network": {
+		"format-wifi": "",
+		"tooltip-format-wifi": " {essid}",
+		"format-ethernet": "󰈀",
+		"tooltip-format-ethernet": "󰈀 {ifname}",
+		"format-disconnected": "",
+		"tooltip-format-disconnected": " Not Connected!",
+		"max-length": 25
+	},
+
+	"pulseaudio": {
+		"format": "{icon}",
+		"format-icons": {
+		"headphone": "",
+		"default": ["", ""],
+		"muted":""
+		},
+		"scroll-step": 1,
+		"on-click": "pavucontrol",
+		"tooltip-format": "{icon} {volume}%"
+	},
+
+	"battery": {
+		"interval": 5,
+		"states": {
+		"good": 100,
+		"critical": 25
+		},
+		"format": "{icon}",
+		"format-icons": {
+		"default": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+		"charging": ["󰢟", "󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"]
+		}
+	}
+}

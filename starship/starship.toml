@@ -1,0 +1,11 @@
+format = '$directory$character'
+
+[directory]
+truncation_length = 0
+read_only = ''
+style = 'bold #bd93f9'
+
+[character]
+disabled = false
+success_symbol = "[](bold #a6e3a1)"
+error_symbol = "[](bold #f18aa7)"
